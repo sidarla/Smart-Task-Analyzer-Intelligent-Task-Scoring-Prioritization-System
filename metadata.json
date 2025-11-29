@@ -1,0 +1,5 @@
+{
+  "name": "PrioritAI Task Analyzer",
+  "description": "A smart task prioritization system featuring algorithmic sorting (Weighted Scoring, Eisenhower Matrix) and Gemini AI-powered productivity coaching.",
+  "requestFramePermissions": []
+}
